@@ -11,3 +11,14 @@ function addOne(scoreId, count) {
         score.textContent = guestScoreCount;
     }
 }
+
+function reset(scoreIdOne, scoreIdTwo) {
+    const scoreOne = document.getElementById(scoreIdOne);
+    const scoreTwo = document.getElementById(scoreIdTwo);
+
+    homeScoreCount = 0;
+    guestScoreCount = 0;
+
+    scoreOne.textContent = homeScoreCount;
+    scoreTwo.textContent = guestScoreCount;
+}

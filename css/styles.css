@@ -18,6 +18,10 @@ main {
     height: 500px;
     width: 1000px;
     border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-bottom: 50px;
 }
 
 .container {
@@ -65,7 +69,7 @@ section article {
     width: 100%;
 }
 
-section article div {
+section article div, main button {
     font-family: 'Cursed Timer ULiL', sans-serif;
     border: 1px solid #9AABD8;
     padding: 20px;
@@ -73,6 +77,15 @@ section article div {
     cursor: pointer;
 }
 
-section article div p {
+section article div p, main button {
     color: #9AABD8;
+}
+
+section article div:hover, main button:hover {
+    background-color: #5c6bb0;
+}
+
+main button {
+    width: 80%;
+    background-color: rgba(0, 0, 0, 0);
 }
